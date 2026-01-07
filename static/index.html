@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Enterprise AI Helpdesk</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Enterprise AI Helpdesk Agent</h1>
+        <div class="subtitle">
+            Agentic AI with RAG, Tools & Governance
+        </div>
+
+        <div class="input-row">
+            <input id="q" type="text" placeholder="Ask something about policy, incident, or system status..." />
+            <button onclick="ask()">Ask</button>
+        </div>
+
+        <div id="result" class="result">
+            Waiting for question...
+        </div>
+
+        <div class="footer">
+            Agentic AI PoC • Deterministic • Enterprise-ready
+        </div>
+    </div>
+
+    <script>
+        async function ask() {
+            const question = document.getElementById("q").value;
+            document.getElementById("result").innerText = "Thinking...";
+
+            const res = await fetch("/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ question })
+            });
+
+            const data = await res.json();
+            document.getElementById("result").innerText = data.response;
+        }
+    </script>
+</body>
+
+</html>

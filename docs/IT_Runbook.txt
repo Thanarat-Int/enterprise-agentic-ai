@@ -1,0 +1,6 @@
+IT Incident Runbook:
+- SEV1: Branch offline -> respond within 15 minutes
+Steps:
+1. Check branch status
+2. Verify firewall and ISP
+3. Create incident ticket

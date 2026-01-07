@@ -1,0 +1,4 @@
+PDPA Policy:
+- Do not store national ID, credit card, or password in logs.
+- Mask personal data before logging.
+- If information is not found in internal documents, the agent must say "Not found in KB".

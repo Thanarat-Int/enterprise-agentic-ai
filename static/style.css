@@ -1,0 +1,90 @@
+/* ===== Global ===== */
+body {
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e5e7eb;
+}
+
+/* ===== Layout ===== */
+.container {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 32px;
+    background: rgba(15, 23, 42, 0.85);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== Header ===== */
+h1 {
+    margin-top: 0;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+    color: #38bdf8;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 32px;
+}
+
+/* ===== Input ===== */
+.input-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+input {
+    flex: 1;
+    padding: 14px 16px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #020617;
+    color: #e5e7eb;
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+button {
+    padding: 14px 22px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: #020617;
+    font-weight: 600;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.4);
+}
+
+/* ===== Result ===== */
+.result {
+    background: #020617;
+    border-radius: 12px;
+    padding: 20px;
+    white-space: pre-wrap;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #e5e7eb;
+    border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+/* ===== Footer ===== */
+.footer {
+    margin-top: 28px;
+    font-size: 12px;
+    color: #64748b;
+    text-align: right;
+}
