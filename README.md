@@ -1,3 +1,7 @@
+## 📸 Demo Screenshot
+
+![Enterprise AI Helpdesk Agent UI](screenshot-ui.png)
+
 Enterprise AI Helpdesk Agent (Agentic AI PoC)
 
 🔹 Overview
